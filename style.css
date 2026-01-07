@@ -1,0 +1,30 @@
+img {
+    width: 60px;
+    padding: 10px;
+}
+
+table,
+tr {
+    background-color: aqua;
+    border: 1px solid red;
+    width: 600px;
+    border-collapse: collapse;
+    margin: 50px auto;
+}
+
+.ho:hover {
+    background-color: chartreuse;
+    cursor: pointer;
+
+}
+
+.mo:hover {
+    background-color: blueviolet;
+    cursor: pointer;
+
+}
+
+.no:hover {
+    background-color: brown;
+    cursor: pointer;
+}
